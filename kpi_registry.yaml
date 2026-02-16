@@ -1,0 +1,19 @@
+kpis:
+  gmv:
+    description: Gross merchandise value (sum of order_value).
+    grain: day
+  take_rate:
+    description: platform_fee / GMV.
+    grain: day
+  conversion_rate:
+    description: purchases / sessions.
+    grain: day
+  buyers_active:
+    description: unique buyers with bid or purchase.
+    grain: day
+  sellers_live:
+    description: unique sellers who started a stream.
+    grain: day
+  buyer_7d_retention:
+    description: buyer active on D0 and any activity in D1..D7.
+    grain: cohort_day
